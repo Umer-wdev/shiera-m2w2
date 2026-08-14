@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Todo App</title>
+    <title>Movie Filter</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -13,24 +13,31 @@
 
     <main class="container">
 
-        <h1>Todo App</h1>
+        <h1>🎬 Movie Filter</h1>
 
-        <form id="todo-form">
+        <div class="controls">
 
             <input
                 type="text"
-                id="todo-input"
-                placeholder="What needs to be done?"
+                id="search"
+                placeholder="Search movies..."
                 autocomplete="off"
             >
 
-            <button type="submit">
-                Add Todo
+            <select id="genre-filter">
+                <option value="all">All Genres</option>
+            </select>
+
+            <button id="top-rated">
+                ⭐ Top Rated
             </button>
 
-        </form>
+        </div>
 
-        <ul id="todo-list"></ul>
+        <p id="movie-count"></p>
+<p id="average-rating"></p>
+
+<ul id="movie-list"></ul>
 
     </main>
 
